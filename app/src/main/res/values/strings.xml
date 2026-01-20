@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">final</string>
+    <string name="profile_button_desc">Profile Button</string>
+    <string name="delete">delete</string>
+    <string name="favorite_button_desc">Favorite Button</string>
+    <string name="play_button_desc">Play Button</string>
+    <string name="back_button_desc">Back Button</string>
+
+
+</resources>
